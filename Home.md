@@ -1,1 +1,1 @@
-Welcome to the gama wiki!
+[Basic Use](https://github.com/RishiKrishna/gama/wiki/Basic-Use)
